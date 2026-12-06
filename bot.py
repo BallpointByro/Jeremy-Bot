@@ -24,7 +24,7 @@ class JeremyBot(commands.Bot):
 bot = JeremyBot()
 
 # Set from the start
-jeremyCode = int(input("JEREMY CODE > "))
+jeremyCode = input("JEREMY CODE > ")
 
 codeArray = []
 
