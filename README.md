@@ -1,1 +1,2 @@
 # Jeremy-Bot
+Discord bot
